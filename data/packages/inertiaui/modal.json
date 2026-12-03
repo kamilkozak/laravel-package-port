@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "inertiaui/modal",
+    "description": "Open any route in a Modal or Slideover without changing your existing routes or controllers",
+    "repository": "https://github.com/inertiaui/modal",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port"
+        },
+        "rust": {
+            "status": "needs-port"
+        }
+    }
+}
