@@ -6,15 +6,16 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "in-progress",
+            "status": "ported",
             "name": "github.com/spatie/laravel-backup-go",
             "url": "https://github.com/spatie/laravel-backup-go",
-            "notes": "Spatie's official Go port. Only the package skeleton so far."
+            "official": true
         },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-backup",
             "url": "https://github.com/spatie/laravel-backup-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-backup",
